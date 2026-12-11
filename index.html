@@ -1,328 +1,98 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>App Support - Mac应用支持中心</title>
-    <meta name="description" content="为 Mac 用户打造优质、高效、隐私优先的原生应用。">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>为 Mac 做的小工具 · App Support</title>
+    <meta name="description" content="浏览右键大师、CleanApps 和飞檐，获取下载、使用指南和技术支持。">
+    <meta name="theme-color" content="#f6f4ec">
     <link rel="icon" href="images/app-icon.png">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <nav class="container">
-            <div class="logo"><a href="index.html"><span class="logo-icon">◆</span><span>App Support</span></a></div>
-            <ul class="nav-links">
-                <li><a href="#apps">应用</a></li>
-                <li><a href="privacy.html">隐私政策</a></li>
-                <li><a href="terms.html">使用条款</a></li>
-                <li><a href="support.html">支持</a></li>
-            </ul>
-            <button class="mobile-menu-btn" aria-label="打开导航菜单">
-                <span></span>
-                <span></span>
-            </button>
-        </nav>
+    <a class="skip-link" href="#main">跳到正文</a>
+    <header class="site-header">
+        <div class="wrap">
+            <a href="index.html" class="brand"><span class="brand-mark" aria-hidden="true"></span>App Support</a>
+            <nav class="site-links" aria-label="网站导航">
+                <a href="index.html#apps" aria-current="page">应用</a>
+                <a href="guides/index.html">使用指南</a>
+                <a href="support.html">技术支持</a>
+            </nav>
+        </div>
     </header>
 
-    <main>
-        <!-- Hero Section -->
-        <section class="hero">
-            <div class="hero-bg">
-                <div class="hero-glow hero-glow-1"></div>
-                <div class="hero-glow hero-glow-2"></div>
-                <div class="hero-glow hero-glow-3"></div>
-            </div>
-            <div class="container hero-content">
-                <div class="hero-badge">为 macOS 打造</div>
-                <h1>Mac 应用支持中心</h1>
-                <p class="hero-subtitle">为您的 Mac 提供优质、高效、安全的应用程序</p>
-                <div class="hero-features">
-                    <div class="hero-feature">
-                        <span class="hero-feature-icon">✓</span>
-                        <span>Apple M 系列原生支持</span>
-                    </div>
-                    <div class="hero-feature">
-                        <span class="hero-feature-icon">✓</span>
-                        <span>Intel 芯片兼容</span>
-                    </div>
-                    <div class="hero-feature">
-                        <span class="hero-feature-icon">✓</span>
-                        <span>隐私优先</span>
-                    </div>
-                </div>
-                <div class="hero-actions">
-                    <a href="#apps" class="btn btn-primary">
-                        <span>浏览应用</span>
-                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-                            <path d="M6 12L10 8L6 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                        </svg>
-                    </a>
-                </div>
-            </div>
-            <div class="hero-scroll-indicator">
-                <div class="scroll-line"></div>
-            </div>
-        </section>
+<main class="wrap" id="main">
+    <div class="home-intro">
+        <h1>为 <i lang="en">Mac</i> 做的<span>小工具</span></h1>
+        <p>给访达加几个顺手的操作，找到难找的应用，把常用的东西放到屏幕顶边。</p>
+    </div>
 
-        <!-- Apps Section -->
-        <section id="apps" class="apps-section">
-            <div class="container">
-                <div class="section-header">
-                    <h2 class="section-title">我们的应用</h2>
-                    <p class="section-subtitle">精心打造，为提升您的 Mac 使用体验而生</p>
-                </div>
-                <div class="apps-grid">
-                    <!-- 右键大师 -->
-                    <div class="app-card">
-                        <div class="app-card-glow"></div>
-                        <div class="app-card-content">
-                            <div class="app-header">
-                                <div class="app-icon-wrapper">
-                                    <img src="images/app-icon.png" alt="右键大师" class="app-icon-img">
-                                </div>
-                                <div class="app-badge free">免费</div>
-                            </div>
-                            <h3 class="app-name">右键大师</h3>
-                            <p class="app-tagline">强大的 Mac 右键菜单增强工具</p>
-                            <p class="app-desc">新建文件、常用目录、发送/复制文件、自定义文件夹图标、拷贝路径、隐藏/显示文件等超多功能，让 macOS 使用体验更上一层楼。</p>
-                            <div class="app-features">
-                                <span class="feature-tag">
-                                    <span class="feature-dot"></span>
-                                    右键增强
-                                </span>
-                                <span class="feature-tag">
-                                    <span class="feature-dot"></span>
-                                    自定义菜单
-                                </span>
-                                <span class="feature-tag">
-                                    <span class="feature-dot"></span>
-                                    快速高效
-                                </span>
-                            </div>
-                            <dl class="download-channels">
-                                <div>
-                                    <dt>Mac App Store</dt>
-                                    <dd><a href="https://apps.apple.com/cn/app/%E5%8F%B3%E9%94%AE%E5%A4%A7%E5%B8%88/id6742123561?mt=12">下载正式版</a></dd>
-                                </div>
-                                <div>
-                                    <dt>TestFlight</dt>
-                                    <dd><a href="https://testflight.apple.com/join/vqYT5rH8">加入测试</a></dd>
-                                </div>
-                                <div>
-                                    <dt>网站下载（.pkg）</dt>
-                                    <dd>暂未开放</dd>
-                                </div>
-                            </dl>
-                            <div class="app-actions">
-                                <a href="apps/rightclick-master.html" class="btn btn-secondary">了解更多</a>
-                            </div>
-                        </div>
+    <section id="apps" aria-labelledby="apps-heading">
+        <div class="section-bar">
+            <h2 id="apps-heading">Mac 应用</h2>
+        </div>
+        <div class="app-grid">
+            <article class="app-card">
+                <div class="app-art art-rightclick"><div class="preview-frame"><img src="images/rightclick-master-preview.jpg" width="800" height="500" alt="右键大师的新建文件类型设置窗口" loading="lazy"></div></div>
+                <div class="app-card-body">
+                    <div class="app-card-title">
+                        <img src="images/app-icon-512.png" width="48" height="48" alt="">
+                        <h3><a href="apps/rightclick-master.html">右键大师</a></h3>
                     </div>
+                    <p>给访达右键菜单加上新建文件、常用目录和快捷文件操作。</p>
+                    <div class="action-row">
+                        <a href="apps/rightclick-master.html" class="detail-link" aria-label="右键大师应用详情">查看详情 <span aria-hidden="true">↗</span></a>
+                        <a href="apps/rightclick-master-support.html" aria-label="右键大师技术支持">技术支持</a>
+                    </div>
+                </div>
+            </article>
+            <article class="app-card">
+                <div class="app-art art-cleanapps"><div class="preview-frame"><img src="images/cleanapps-preview.jpg" width="800" height="500" alt="CleanApps 的拖拽窗口" loading="lazy"></div></div>
+                <div class="app-card-body">
+                    <div class="app-card-title">
+                        <img src="images/cleanapps-icon-512.png" width="48" height="48" alt="">
+                        <h3><a href="apps/cleanapps.html">CleanApps</a></h3>
+                    </div>
+                    <p>找到已安装的应用和关联文件，在访达中打开所在位置。</p>
+                    <div class="action-row">
+                        <a href="apps/cleanapps.html" class="detail-link" aria-label="CleanApps应用详情">查看详情 <span aria-hidden="true">↗</span></a>
+                        <a href="apps/cleanapps-support.html" aria-label="CleanApps技术支持">技术支持</a>
+                    </div>
+                </div>
+            </article>
+            <article class="app-card">
+                <div class="app-art art-notchfold"><div class="feature-icon"><img src="images/notchfold-icon.png" width="256" height="256" alt=""></div></div>
+                <div class="app-card-body">
+                    <div class="app-card-title">
+                        <img src="images/notchfold-icon.png" width="48" height="48" alt="">
+                        <h3><a href="apps/notchfold-overview.html">飞檐 <small>NotchFold</small></a></h3>
+                    </div>
+                    <p>从 Mac 屏幕顶边展开音乐、日历、文件托盘和启动台。</p>
+                    <div class="action-row">
+                        <a href="apps/notchfold-overview.html" class="detail-link" aria-label="飞檐应用详情">查看详情 <span aria-hidden="true">↗</span></a>
+                        <a href="apps/notchfold.html" aria-label="飞檐技术支持">技术支持</a>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
 
-                    <!-- CleanApps -->
-                    <div class="app-card">
-                        <div class="app-card-glow"></div>
-                        <div class="app-card-content">
-                            <div class="app-header">
-                                <div class="app-icon-wrapper">
-                                    <img src="images/cleanapps-icon-512.png" alt="CleanApps" class="app-icon-img">
-                                </div>
-                            </div>
-                            <h3 class="app-name">CleanApps</h3>
-                            <p class="app-tagline">Mac 应用彻底卸载工具</p>
-                            <p class="app-desc">拖拽即可彻底卸载应用，自动扫描并清除缓存、偏好设置、日志等所有关联文件，释放磁盘空间。</p>
-                            <div class="app-features">
-                                <span class="feature-tag">
-                                    <span class="feature-dot"></span>
-                                    拖拽卸载
-                                </span>
-                                <span class="feature-tag">
-                                    <span class="feature-dot"></span>
-                                    彻底清除
-                                </span>
-                                <span class="feature-tag">
-                                    <span class="feature-dot"></span>
-                                    空间分析
-                                </span>
-                            </div>
-                            <dl class="download-channels">
-                                <div>
-                                    <dt>Mac App Store</dt>
-                                    <dd><a href="https://apps.apple.com/cn/app/cleanapps/id6742123483">下载正式版</a></dd>
-                                </div>
-                                <div>
-                                    <dt>TestFlight</dt>
-                                    <dd><a href="https://testflight.apple.com/join/TPYxN2VU">加入测试</a></dd>
-                                </div>
-                                <div>
-                                    <dt>网站下载（.pkg）</dt>
-                                    <dd>暂未开放</dd>
-                                </div>
-                            </dl>
-                            <div class="app-actions">
-                                <a href="apps/cleanapps.html" class="btn btn-secondary">了解更多</a>
-                            </div>
-                        </div>
-                    </div>
+    <div class="home-help">
+        <a href="guides/index.html">使用指南 <span class="arrow" aria-hidden="true">↗</span></a>
+        <a href="privacy.html">应用隐私政策 <span class="arrow" aria-hidden="true">↗</span></a>
+    </div>
+</main>
 
-                    <!-- 飞檐 NotchFold -->
-                    <div class="app-card">
-                        <div class="app-card-glow"></div>
-                        <div class="app-card-content">
-                            <div class="app-header">
-                                <div class="app-icon-wrapper">
-                                    <img src="images/notchfold-icon.png" alt="" class="app-icon-img">
-                                </div>
-                            </div>
-                            <h3 class="app-name">飞檐 NotchFold</h3>
-                            <p class="app-tagline">Mac 屏幕顶边的快捷面板</p>
-                            <p class="app-desc">查看正在播放的歌曲和专注倒计时，展开面板即可暂存文件、打开应用或浏览当天日程。</p>
-                            <dl class="download-channels">
-                                <div>
-                                    <dt>Mac App Store</dt>
-                                    <dd>审核中</dd>
-                                </div>
-                                <div>
-                                    <dt>TestFlight</dt>
-                                    <dd><a href="https://testflight.apple.com/join/aY6WRwjh">加入测试</a></dd>
-                                </div>
-                                <div>
-                                    <dt>网站下载（.pkg）</dt>
-                                    <dd>暂未开放</dd>
-                                </div>
-                            </dl>
-                            <div class="app-actions">
-                                <a href="apps/notchfold.html" class="btn btn-secondary">技术支持</a>
-                                <a href="apps/notchfold-privacy.html" class="btn btn-secondary">隐私政策</a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- 更多应用占位 -->
-                    <div class="app-card app-card-placeholder">
-                        <div class="app-card-content">
-                            <div class="app-header">
-                                <div class="app-icon-wrapper app-icon-wrapper-placeholder">
-                                    <span class="app-icon">🚀</span>
-                                </div>
-                                <div class="app-badge new">即将推出</div>
-                            </div>
-                            <h3 class="app-name">更多应用</h3>
-                            <p class="app-tagline">持续开发中</p>
-                            <p class="app-desc">我们正在开发更多优质 Mac 应用，敬请期待！</p>
-                            <div class="app-features">
-                                <span class="feature-tag">
-                                    <span class="feature-dot"></span>
-                                    原生体验
-                                </span>
-                                <span class="feature-tag">
-                                    <span class="feature-dot"></span>
-                                    高效安全
-                                </span>
-                            </div>
-                            <div class="app-actions">
-                                <a href="support.html" class="btn btn-secondary">
-                                    联系我们
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Features Section -->
-        <section class="features-section">
-            <div class="container">
-                <div class="section-header">
-                    <h2 class="section-title">为什么选择我们</h2>
-                    <p class="section-subtitle">以用户为中心，专注打造卓越的 Mac 应用体验</p>
-                </div>
-                <div class="features-grid">
-                    <div class="feature-card">
-                        <div class="feature-icon-bg">
-                            <span class="feature-icon">🔒</span>
-                        </div>
-                        <h3>隐私保护</h3>
-                        <p>各应用的隐私政策说明处理哪些数据、何时联网，以及如何管理权限。</p>
-                    </div>
-                    <div class="feature-card">
-                        <div class="feature-icon-bg">
-                            <span class="feature-icon">⚡</span>
-                        </div>
-                        <h3>原生性能</h3>
-                        <p>针对 Apple M 系列芯片深度优化，充分发挥硬件性能</p>
-                    </div>
-                    <div class="feature-card">
-                        <div class="feature-icon-bg">
-                            <span class="feature-icon">🎨</span>
-                        </div>
-                        <h3>精美设计</h3>
-                        <p>遵循 macOS 设计规范，提供原生、流畅、美观的用户界面</p>
-                    </div>
-                    <div class="feature-card">
-                        <div class="feature-icon-bg">
-                            <span class="feature-icon">🔄</span>
-                        </div>
-                        <h3>持续更新</h3>
-                        <p>定期更新，持续改进，确保应用始终保持最佳状态</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- CTA Section -->
-        <section class="cta-section">
-            <div class="container">
-                <div class="cta-content">
-                    <h2>开始提升您的 Mac 体验</h2>
-                    <p>立即下载我们的应用，体验更高效的 macOS 使用方式</p>
-                    <a href="https://apps.apple.com/cn/app/%E5%8F%B3%E9%94%AE%E5%A4%A7%E5%B8%88/id6742123561?mt=12" class="btn btn-white btn-lg" target="_blank">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                            <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
-                        </svg>
-                        下载右键大师
-                    </a>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-brand">
-                    <div class="logo">
-                        <span class="logo-icon">◆</span>
-                        <span>App Support</span>
-                    </div>
-                    <p>为 Mac 用户提供优质、高效、安全的应用程序</p>
-                </div>
-                <div class="footer-links">
-                    <div class="footer-links-group">
-                        <h4>应用</h4>
-                        <a href="apps/rightclick-master.html">右键大师</a>
-                        <a href="apps/cleanapps.html">CleanApps</a>
-                        <a href="apps/notchfold.html">飞檐 NotchFold</a>
-                    </div>
-                    <div class="footer-links-group">
-                        <h4>法律</h4>
-                        <a href="privacy.html">隐私政策</a>
-                        <a href="terms.html">使用条款</a>
-                    </div>
-                    <div class="footer-links-group">
-                        <h4>支持</h4>
-                        <a href="support.html">联系我们</a>
-                    </div>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; 2026 App Support. All rights reserved.</p>
+    <footer class="site-footer">
+        <div class="wrap">
+            <p>© 2026 App Support</p>
+            <div class="footer-links">
+                <a href="privacy.html">隐私政策</a>
+                <a href="terms.html">使用条款</a>
+                <a href="mailto:justfat.gh@gmail.com">联系开发者</a>
             </div>
         </div>
     </footer>
-
-    <script src="script.js"></script>
 </body>
 </html>

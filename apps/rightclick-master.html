@@ -1,155 +1,75 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>右键大师 - 强大的Mac右键菜单工具</title>
-    <meta name="description" content="右键大师是一款原生 macOS 右键菜单增强工具，让文件操作更快捷。">
-    <link rel="icon" href="../images/app-icon.png">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>右键大师 · App Support</title>
+    <meta name="description" content="给访达右键菜单加上新建文件、常用目录和快捷文件操作。">
+    <meta name="theme-color" content="#f6f4ec">
+    <link rel="icon" href="../images/app-icon-512.png">
     <link rel="stylesheet" href="../style.css">
 </head>
 <body>
-    <header>
-        <nav class="container">
-            <div class="logo"><a href="../index.html">App Support</a></div>
-            <ul class="nav-links">
-                <li><a href="../index.html#apps">应用</a></li>
-                <li><a href="../privacy.html">隐私政策</a></li>
-                <li><a href="../terms.html">使用条款</a></li>
-                <li><a href="../support.html">支持</a></li>
-            </ul>
-            <button class="mobile-menu-btn" aria-label="打开导航菜单"><span></span><span></span></button>
-        </nav>
+    <a class="skip-link" href="#main">跳到正文</a>
+    <header class="site-header">
+        <div class="wrap">
+            <a href="../index.html" class="brand"><span class="brand-mark" aria-hidden="true"></span>App Support</a>
+            <nav class="site-links" aria-label="网站导航">
+                <a href="../index.html#apps">应用</a>
+                <a href="../guides/index.html">使用指南</a>
+                <a href="../support.html">技术支持</a>
+            </nav>
+        </div>
     </header>
 
-    <main>
-        <section class="app-hero">
-            <div class="container">
-                <div class="app-hero-content">
-                    <div class="product-icon"><img src="../images/app-icon-512.png" alt=""></div>
-                    <span class="app-badge free">免费</span>
-                    <h1>右键大师</h1>
-                    <p class="app-tagline">专业，更有实力。强大的Mac右键菜单增强工具</p>
-                    <p class="chip-support">原生支持 Apple M系列和 Intel 芯片</p>
-                    <dl class="download-channels">
-                        <div>
-                            <dt>Mac App Store</dt>
-                            <dd><a href="https://apps.apple.com/cn/app/%E5%8F%B3%E9%94%AE%E5%A4%A7%E5%B8%88/id6742123561?mt=12">下载正式版</a></dd>
-                        </div>
-                        <div>
-                            <dt>TestFlight</dt>
-                            <dd><a href="https://testflight.apple.com/join/vqYT5rH8">加入测试</a></dd>
-                        </div>
-                        <div>
-                            <dt>网站下载（.pkg）</dt>
-                            <dd>暂未开放</dd>
-                        </div>
-                    </dl>
-                </div>
+<main id="main" class="wrap">
+    <nav class="breadcrumbs" aria-label="当前位置">
+        <ol>
+            <li><a href="../index.html">首页</a></li>
+            <li aria-current="page">右键大师</li>
+        </ol>
+    </nav>
+    <nav class="page-links" aria-label="右键大师页面">
+        <a href="rightclick-master.html" aria-current="page">应用详情</a>
+        <a href="rightclick-master-support.html">技术支持</a>
+        <a href="rightclick-master-privacy.html">隐私政策</a>
+        <a href="../guides/index.html#rightclick-master">使用指南</a>
+    </nav>
+    <section class="product-hero" aria-labelledby="product-heading">
+        <div class="product-copy">
+            <img src="../images/app-icon-512.png" width="80" height="80" alt="">
+            <h1 id="product-heading">右键大师</h1>
+            <p class="lead">给访达右键菜单加上新建文件、常用目录和快捷文件操作。</p>
+            <div class="action-row">
+                <a href="https://apps.apple.com/cn/app/右键大师/id6742123561?mt=12" class="button">在 Mac App Store 查看</a>
+                <a href="https://testflight.apple.com/join/vqYT5rH8" class="button button-secondary">加入 TestFlight</a>
             </div>
-        </section>
+            <p class="product-meta">macOS 10.15 或更高版本。</p>
+        </div>
+        <div class="app-art art-rightclick"><div class="preview-frame"><img src="../images/rightclick-master-preview.jpg" width="800" height="500" alt="右键大师的新建文件类型设置窗口"></div></div>
+    </section>
+    <section class="product-features" aria-labelledby="features">
+        <div class="section-bar">
+            <h2 id="features">主要功能</h2>
+            <a href="../guides/rightclick-master/enable-finder-extension.html">阅读使用指南 <span class="arrow" aria-hidden="true">↗</span></a>
+        </div>
+        <div class="feature-grid">
+            <section class="feature"><h3>新建文件</h3><p>通过访达右键菜单创建常用格式的文件，也可以添加自己的模板。</p></section>
+            <section class="feature"><h3>常用目录</h3><p>把经常使用的位置放进右键菜单，打开目录或将文件复制到指定位置。</p></section>
+            <section class="feature"><h3>快捷文件操作</h3><p>从右键菜单拷贝文件路径、显示隐藏文件或进入终端。</p></section>
+        </div>
+    </section>
+</main>
 
-        <section class="app-intro">
-            <div class="container">
-                <h2>强大的macOS右键菜单工具</h2>
-                <p>右键大师以优秀设计与丰富功能为Mac带来绝佳的使用体验，众多功能与右键融为一体，深得人心的设计，让你即刻进入高效的Mac使用体验，快、高效、便捷，效果出奇的好！</p>
-            </div>
-        </section>
-
-        <section id="features" class="features">
-            <div class="container">
-                <h2>核心功能</h2>
-                <div class="feature-grid">
-                    <div class="feature-card">
-                        <div class="feature-icon">📄</div>
-                        <h3>新建文件</h3>
-                        <p>多种格式，快速新建。支持 <strong>TXT、RTF、XML、Word、Excel、PPT、WPS文字、WPS表格、WPS演示、Pages、Numbers、Keynote、Ai、PSD、Markdown</strong> 等格式，还可添加自定义格式文件。</p>
-                    </div>
-                    <div class="feature-card">
-                        <div class="feature-icon">📁</div>
-                        <h3>复制/移动文件到</h3>
-                        <p>无需打开层层访达窗口来移动文件，右键即可将文件移动或复制到指定位置，便捷无比。</p>
-                    </div>
-                    <div class="feature-card">
-                        <div class="feature-icon">⚡</div>
-                        <h3>常用目录</h3>
-                        <p>将高频打开的目录设置为常用目录，右键一键进入，快捷方便！常用的，必然要快。</p>
-                    </div>
-                    <div class="feature-card">
-                        <div class="feature-icon">🎨</div>
-                        <h3>自定义文件夹图标</h3>
-                        <p>默认文件夹太单调？换上漂亮、醒目的自定义文件夹图标，让你的文件夹漂亮起来，更好找！</p>
-                    </div>
-                    <div class="feature-card">
-                        <div class="feature-icon">✂️</div>
-                        <h3>剪切、粘贴文件</h3>
-                        <p>终于，macOS有了剪切、粘贴！习惯了Windows操作方式的用户，现在可以无缝适应了。</p>
-                    </div>
-                    <div class="feature-card">
-                        <div class="feature-icon">🗑️</div>
-                        <h3>彻底删除</h3>
-                        <p>直接将文件从Mac上删除，相当于先移到废纸篓再清除，一步完成，无需二次操作。</p>
-                    </div>
-                    <div class="feature-card">
-                        <div class="feature-icon">📋</div>
-                        <h3>拷贝路径</h3>
-                        <p>右键选中文件，或在访达窗口空白处，可快速拷贝文件路径，方便在其他应用中使用。</p>
-                    </div>
-                    <div class="feature-card">
-                        <div class="feature-icon">👁️</div>
-                        <h3>隐藏/显示文件</h3>
-                        <p>右键快捷显示或隐藏文件，无需使用终端命令，一键切换。</p>
-                    </div>
-                    <div class="feature-card">
-                        <div class="feature-icon">💻</div>
-                        <h3>终端打开</h3>
-                        <p>选择文件夹或在空白处右键，一键在 <strong>终端、iTerm2、VS Code、Sublime Text、Emacs</strong> 中打开该路径。</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="app-about">
-            <div class="container">
-                <h2>常用操作，一次右键就够了</h2>
-                <p>右键大师把新建文件、复制与移动、常用目录、路径拷贝等高频操作带进 Finder 右键菜单。少开窗口，少绕步骤，让文件整理更直接。</p>
-                <div class="highlight-box">
-                    <h3>让 Finder 更顺手</h3>
-                    <ul>
-                        <li>✅ 完全免费，无内购，无广告</li>
-                        <li>✅ 不收集任何用户数据，保护隐私</li>
-                        <li>✅ 原生支持 Apple M系列 和 Intel 芯片</li>
-                        <li>✅ 支持新建 15+ 种文件格式</li>
-                        <li>✅ 快速复制或移动文件到指定位置</li>
-                        <li>✅ 常用目录、路径拷贝与终端快捷入口</li>
-                        <li>✅ 持续更新，不断优化</li>
-                    </ul>
-                </div>
-            </div>
-        </section>
-
-        <section class="download-section">
-            <div class="container">
-                <h2>立即下载</h2>
-                <p>从Mac App Store免费下载右键大师</p>
-                <a href="https://apps.apple.com/cn/app/%E5%8F%B3%E9%94%AE%E5%A4%A7%E5%B8%88/id6742123561?mt=12" class="cta-button" target="_blank">
-                    从 App Store 下载
-                </a>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <div class="container">
+    <footer class="site-footer">
+        <div class="wrap">
+            <p>© 2026 App Support</p>
             <div class="footer-links">
-                <a href="../privacy.html">隐私政策</a>
+                <a href="rightclick-master-privacy.html">隐私政策</a>
                 <a href="../terms.html">使用条款</a>
-                <a href="../support.html">联系我们</a>
+                <a href="mailto:justfat.gh@gmail.com">联系开发者</a>
             </div>
-            <p>&copy; 2026 App Support. All rights reserved.</p>
         </div>
     </footer>
-
-    <script src="../script.js"></script>
 </body>
 </html>

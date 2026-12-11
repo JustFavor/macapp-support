@@ -1,46 +1,27 @@
-# App Support - Mac应用支持中心
+# App Support
 
-这是App Support的官方网站仓库，用于展示和提供Mac应用程序的支持信息。
+右键大师、CleanApps 和飞檐（NotchFold）的应用官网与支持中心。使用静态 HTML 和共用 CSS，由 GitHub Pages 托管。
 
-## 网站结构
+## 应用页面
 
-```
-├── index.html          # 首页 - 展示所有应用
-├── apps/               # 应用详情页面
-│   └── rightclick-master.html  # 右键大师详情页
-├── privacy.html        # 隐私政策
-├── terms.html          # 使用条款
-├── support.html        # 联系我们
-├── style.css           # 样式文件
-└── script.js           # 脚本文件
-```
+| 应用 | 产品详情 | App Store 支持网址 | App Store 隐私网址 |
+| --- | --- | --- | --- |
+| 右键大师 | [详情](apps/rightclick-master.html) | [技术支持](apps/rightclick-master-support.html) | [隐私政策](apps/rightclick-master-privacy.html) |
+| CleanApps | [详情](apps/cleanapps.html) | [技术支持](apps/cleanapps-support.html) | [隐私政策](apps/cleanapps-privacy.html) |
+| 飞檐 | [详情](apps/notchfold-overview.html) | [中文支持](apps/notchfold.html) · [英文支持](apps/notchfold-en.html) | [中文隐私](apps/notchfold-privacy.html) · [英文隐私](apps/notchfold-privacy-en.html) |
 
-## 特色
+上表的路径相对于 https://justfavor.github.io/macapp-support/ 。已对外发布的支持和隐私链接应继续指向可用页面。根目录的 [技术支持](support.html) 和 [隐私政策](privacy.html) 提供各应用的入口，后者也保留了右键大师与 CleanApps 的通用政策。
 
-- 🎨 现代简洁的设计风格
-- 📱 响应式布局，支持移动设备
-- 🚀 多应用支持架构
-- 🔒 注重隐私保护
-- ⚡ 原生支持 Apple M系列和 Intel 芯片
+## 添加教程
 
-## 当前应用
+1. 在 `guides/<应用目录>/` 中新增一个英文短文件名的 HTML 文件。可以从 [飞檐入门文章](guides/notchfold/first-steps.html) 复制页面结构，替换标题、描述、图标、应用导航和正文。
+2. 在 [教程目录](guides/index.html) 中给该应用添加一个文章链接。应用详情和支持页的「使用指南」指向目录中的该应用分组，现有的常见问题也可以直接链接到对应文章。
+3. 在浏览器中通过两个入口打开新文章，检查返回应用、支持、隐私的链接，以及窄屏上的正文和配图。
 
-### 右键大师
-强大的Mac右键菜单增强工具，提供新建文件、常用目录、发送/复制文件等功能。
+## 本地预览
 
-## 本地开发
+在仓库目录运行 `python3 -m http.server 8000`，访问 [localhost:8000](http://localhost:8000/)。站内资源使用相对路径，可部署到 GitHub Pages 的项目子路径。
 
-1. 克隆仓库
-```bash
-git clone https://github.com/JustFavor/macapp-support.git
-```
+## 图片
 
-2. 在浏览器中打开 `index.html`
-
-## 部署
-
-网站通过 GitHub Pages 自动部署。推送到 main 分支后，网站将自动更新。
-
-## 许可证
-
-Copyright © 2026 App Support. All rights reserved.
+右键大师与 CleanApps 的界面图片取自各自的 Mac App Store 产品页。飞檐的展示图使用现有的产品图标。
